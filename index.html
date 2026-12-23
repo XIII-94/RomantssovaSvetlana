@@ -1,0 +1,3290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Светлана Романцова — Психологическое консультирование · Якутск и онлайн</title>
+  <meta name="description" content="Психологическое консультирование со Светланой Романцовой в экзистенциально-гуманистическом подходе. Очно в Якутске и онлайн. 60 минут — 5 000 ₽." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* 1. Базовые бумаги */
+      --bg-paper:        #F6F2EA;
+      --bg-paper-alt:    #EDE7DA;
+      --bg-paper-elev:   #FBF9F4;
+
+      /* 2. Четыре цветовых регистра полос */
+      --bg-sage:         #E6EEE9;
+      --border-sage:     #C5D4CB;
+
+      --bg-clay:         #F5EAE3;
+      --border-clay:     #DFC8BA;
+
+      --bg-pine-deep:    #1F3B31;
+      --bg-pine-soft:    #26473B;
+      --border-pine-dim: rgba(246, 242, 234, 0.18);
+
+      /* 3. Типографика и нейтрали (WCAG AA >= 4.5:1) */
+      --ink:             #1E2421;
+      --ink-muted:       #4A514D;
+      --ink-on-sage:     #43524B;
+      --ink-on-clay:     #5A4942;
+      --ink-on-dark:     #F6F2EA;
+      --ink-on-dark-sub: #C9D6CE;
+
+      /* 4. Брендовые и интерактивные акценты */
+      --pine:            #2D4A3E;
+      --pine-hover:      #1F3B31;
+      --pine-heading:    #244237;
+
+      --terracotta:      #8C4B30;
+      --terracotta-deep: #844329;
+      --terracotta-dark: #E29A70;
+
+      --ochre:           #6E4B19;
+      --ochre-bg:        #F4ECDC;
+      --ochre-border:    #E2D2B4;
+      --ochre-gold:      #D6A868;
+      --ochre-light:     #DFB679;
+
+      /* 5. Семантические цвета категорий запросов */
+      --cat-support-fg:  #1F3B31;
+      --cat-support-bg:  #E6EEE9;
+      --cat-support-dot: #2D4A3E;
+
+      --cat-anxiety-fg:  #334B61;
+      --cat-anxiety-bg:  #E8EEF2;
+      --cat-anxiety-dot: #4B5F73;
+
+      --cat-rel-fg:      #844329;
+      --cat-rel-bg:      #F5EAE3;
+      --cat-rel-dot:     #9C5A3C;
+
+      --border-hairline: #DCD4C4;
+      --border-strong:   #C5BA9F;
+      --focus-ring:      rgba(45, 74, 62, 0.32);
+
+      --font-serif: 'Spectral', Georgia, 'Times New Roman', serif;
+      --font-sans:  'Golos Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono:  'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+      --container-max: 1120px;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --transition-fast: 180ms ease;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+      background-color: var(--bg-paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-paper);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, textarea, select {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--pine);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(246, 242, 234, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+      gap: 20px;
+    }
+
+    .brand {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      color: var(--pine-heading);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      font-size: 0.89rem;
+      color: var(--ink-muted);
+      padding: 4px 0;
+      border-bottom: 1.5px solid transparent;
+      transition: color var(--transition-fast), border-color var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.is-active {
+      color: var(--pine-heading);
+      border-bottom-color: var(--terracotta);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      line-height: 1.2;
+      cursor: pointer;
+      transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--pine);
+      color: var(--bg-paper);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--pine-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-terracotta {
+      background-color: var(--terracotta);
+      color: var(--bg-paper);
+    }
+
+    .btn-terracotta:hover {
+      background-color: var(--terracotta-deep);
+      transform: translateY(-1px);
+    }
+
+    .btn-ochre {
+      background-color: var(--ochre-gold);
+      color: var(--bg-pine-deep);
+      border-color: var(--ochre-gold);
+    }
+
+    .btn-ochre:hover {
+      background-color: var(--ochre-light);
+      border-color: var(--ochre-light);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      border-color: var(--border-strong);
+      color: var(--ink);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-paper-alt);
+      border-color: var(--ink-muted);
+    }
+
+    .btn-ghost {
+      background-color: transparent;
+      color: var(--pine);
+      padding: 10px 6px;
+      border-bottom: 1px solid rgba(45, 74, 62, 0.35);
+      border-radius: 0;
+    }
+
+    .btn-ghost:hover {
+      border-bottom-color: var(--pine);
+    }
+
+    .btn-sm {
+      padding: 8px 15px;
+      font-size: 0.875rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      width: 40px;
+      height: 40px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--ink);
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: var(--bg-paper-elev);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 14px 24px 18px;
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .mobile-nav-list a {
+      display: block;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-hairline);
+      color: var(--ink);
+      font-size: 1rem;
+    }
+
+    .mobile-nav-list li:last-child a {
+      border-bottom: none;
+    }
+
+    /* Section Tonal Bands */
+    .section {
+      position: relative;
+      padding: 68px 0;
+      border-bottom: 1px solid var(--border-hairline);
+      overflow: hidden;
+    }
+
+    .band-paper {
+      background-color: var(--bg-paper);
+    }
+
+    .band-elev {
+      background-color: var(--bg-paper-elev);
+    }
+
+    .band-sage {
+      background-color: var(--bg-sage);
+      border-bottom-color: var(--border-sage);
+    }
+
+    .band-sage .section-title,
+    .band-sage h3 {
+      color: var(--pine-heading);
+    }
+
+    .band-sage .section-lead {
+      color: var(--ink-on-sage);
+    }
+
+    .band-clay {
+      background-color: var(--bg-clay);
+      border-bottom-color: var(--border-clay);
+    }
+
+    .band-clay .section-title {
+      color: var(--pine-heading);
+    }
+
+    .band-clay .section-lead {
+      color: var(--ink-on-clay);
+    }
+
+    .band-dark {
+      background-color: var(--bg-pine-deep);
+      color: var(--ink-on-dark);
+      border-bottom-color: var(--border-pine-dim);
+    }
+
+    .band-dark .section-title {
+      color: var(--ink-on-dark);
+    }
+
+    .band-dark .section-lead {
+      color: var(--ink-on-dark-sub);
+    }
+
+    .band-dark .margin-note {
+      border-left-color: var(--ochre-gold);
+      color: var(--ink-on-dark-sub);
+    }
+
+    .band-dark .margin-note__tag {
+      color: var(--ochre-gold);
+    }
+
+    .band-dark button:focus-visible,
+    .band-dark a:focus-visible {
+      outline-color: var(--ochre-gold);
+    }
+
+    /* Editorial Margin Grid */
+    .editorial-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 185px minmax(0, 1fr);
+      gap: 40px;
+      align-items: start;
+    }
+
+    .margin-note {
+      border-left: 2px solid var(--terracotta);
+      padding-left: 14px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--ink-muted);
+      letter-spacing: 0.01em;
+      position: sticky;
+      top: 84px;
+    }
+
+    .margin-note__tag {
+      display: block;
+      color: var(--terracotta);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 2.8vw, 2.25rem);
+      font-weight: 500;
+      line-height: 1.22;
+      letter-spacing: -0.015em;
+      margin: 0 0 18px;
+      color: var(--ink);
+    }
+
+    .section-lead {
+      font-size: 1.04rem;
+      color: var(--ink-muted);
+      margin: 0 0 28px;
+      max-width: 64ch;
+    }
+
+    /* Botanical Editorial Ornaments */
+    .botanical-sprig {
+      position: absolute;
+      right: 24px;
+      bottom: -6px;
+      color: var(--ochre-gold);
+      opacity: 0.18;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .botanical-divider {
+      display: block;
+      margin: 26px 0 18px;
+      color: var(--terracotta);
+      opacity: 0.65;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 54px 0 66px;
+      background-color: var(--bg-paper);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(260px, 0.85fr);
+      gap: 52px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--terracotta);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0 0 16px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1.5px;
+      background: var(--ochre-gold);
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.6vw, 2.75rem);
+      font-weight: 500;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin: 0 0 20px;
+      color: var(--pine-heading);
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--terracotta);
+    }
+
+    .hero-subtitle {
+      font-size: 1.05rem;
+      color: var(--ink-muted);
+      margin: 0 0 24px;
+      max-width: 56ch;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 26px;
+    }
+
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      border: 1px solid transparent;
+    }
+
+    .tag-pill--sage {
+      background: var(--cat-support-bg);
+      color: var(--cat-support-fg);
+      border-color: var(--border-sage);
+    }
+
+    .tag-pill--ochre {
+      background: var(--ochre-bg);
+      color: var(--ochre);
+      border-color: var(--ochre-border);
+    }
+
+    .tag-pill--clay {
+      background: var(--cat-rel-bg);
+      color: var(--cat-rel-fg);
+      border-color: var(--border-clay);
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px 22px;
+    }
+
+    /* Editorial Shifted Portrait Frame */
+    .portrait-wrap {
+      position: relative;
+      padding: 0 12px 12px 0;
+    }
+
+    .portrait-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 14px 0 0 14px;
+      background: var(--bg-sage);
+      border: 1px solid var(--border-sage);
+      border-radius: var(--radius-md);
+      z-index: 0;
+    }
+
+    .portrait-wrap::after {
+      content: "";
+      position: absolute;
+      inset: -8px 22px 22px -8px;
+      border: 1px solid var(--ochre-gold);
+      border-radius: var(--radius-md);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .portrait-card {
+      position: relative;
+      z-index: 1;
+      background-color: var(--bg-paper-elev);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .portrait-card__img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: none;
+    }
+
+    .portrait-card.has-photo .portrait-card__img {
+      display: block;
+    }
+
+    .portrait-card.has-photo .portrait-placeholder {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .portrait-placeholder {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px 24px;
+      color: var(--ink-muted);
+      transition: opacity var(--transition-fast);
+    }
+
+    .portrait-emblem {
+      width: 68px;
+      height: 68px;
+      margin-bottom: 18px;
+      color: var(--pine);
+    }
+
+    .portrait-placeholder__title {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: var(--pine-heading);
+      margin: 0 0 8px;
+    }
+
+    .portrait-placeholder__note {
+      font-size: 0.85rem;
+      line-height: 1.5;
+      margin: 0;
+      max-width: 28ch;
+    }
+
+    .portrait-controls {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 14px;
+      background: rgba(246, 242, 234, 0.94);
+      border-top: 1px solid var(--border-hairline);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+    }
+
+    .portrait-upload-btn {
+      background: var(--bg-paper-elev);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 5px 10px;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      cursor: pointer;
+      color: var(--pine-heading);
+      font-weight: 500;
+      transition: background-color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .portrait-upload-btn:hover {
+      background: var(--bg-sage);
+      border-color: var(--pine);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Requests Filter & Color-Coded Hairline List */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .filter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 0.875rem;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+
+    .filter-pill:hover {
+      border-color: var(--pine);
+      color: var(--ink);
+    }
+
+    .filter-pill.is-active {
+      background: var(--pine);
+      border-color: var(--pine);
+      color: var(--bg-paper);
+    }
+
+    .filter-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .filter-pill.is-active .filter-dot {
+      background: var(--ochre-gold) !important;
+    }
+
+    .request-list {
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .request-item {
+      border-bottom: 1px solid var(--border-hairline);
+      border-left: 3px solid transparent;
+      padding-left: 14px;
+      margin-left: -14px;
+      transition: border-left-color var(--transition-fast);
+    }
+
+    .request-item[hidden] {
+      display: none;
+    }
+
+    .request-item[data-category="meaning"].is-open { border-left-color: var(--cat-support-dot); }
+    .request-item[data-category="trauma"].is-open  { border-left-color: var(--cat-anxiety-dot); }
+    .request-item[data-category="relations"].is-open { border-left-color: var(--cat-rel-dot); }
+
+    .request-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 18px 0;
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr) auto;
+      gap: 14px;
+      align-items: baseline;
+      text-align: left;
+      cursor: pointer;
+      color: var(--ink);
+    }
+
+    .request-trigger:hover .request-quote {
+      color: var(--pine);
+    }
+
+    .request-num {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--terracotta);
+    }
+
+    .request-quote {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 400;
+      line-height: 1.35;
+      transition: color var(--transition-fast);
+    }
+
+    .request-icon {
+      font-family: var(--font-mono);
+      font-size: 1.1rem;
+      color: var(--ink-muted);
+      transition: transform var(--transition-fast), color var(--transition-fast);
+      padding-left: 8px;
+    }
+
+    .request-item.is-open .request-icon {
+      transform: rotate(45deg);
+      color: var(--terracotta);
+    }
+
+    .request-body {
+      display: none;
+      padding: 0 0 20px 50px;
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+      max-width: 64ch;
+    }
+
+    .request-item.is-open .request-body {
+      display: block;
+    }
+
+    .request-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .cat-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 500;
+    }
+
+    .cat-badge::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+    }
+
+    .cat-badge--meaning {
+      background: var(--cat-support-bg);
+      color: var(--cat-support-fg);
+    }
+    .cat-badge--meaning::before { background: var(--cat-support-dot); }
+
+    .cat-badge--trauma {
+      background: var(--cat-anxiety-bg);
+      color: var(--cat-anxiety-fg);
+    }
+    .cat-badge--trauma::before { background: var(--cat-anxiety-dot); }
+
+    .cat-badge--relations {
+      background: var(--cat-rel-bg);
+      color: var(--cat-rel-fg);
+    }
+    .cat-badge--relations::before { background: var(--cat-rel-dot); }
+
+    .discuss-topic-btn {
+      background: none;
+      border: none;
+      padding: 4px 0;
+      color: var(--terracotta);
+      font-size: 0.88rem;
+      font-weight: 500;
+      border-bottom: 1px solid rgba(140, 75, 48, 0.35);
+      cursor: pointer;
+      transition: color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .discuss-topic-btn:hover {
+      color: var(--terracotta-deep);
+      border-bottom-color: var(--terracotta-deep);
+    }
+
+    /* Boundaries Callout in Clay */
+    .boundaries-box {
+      margin-top: 34px;
+      padding: 22px 24px;
+      background-color: var(--bg-clay);
+      border-left: 3px solid var(--terracotta-deep);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+
+    .boundaries-box h3 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 500;
+      margin: 0 0 8px;
+      color: var(--terracotta-deep);
+    }
+
+    .boundaries-box p {
+      margin: 0 0 10px;
+      font-size: 0.93rem;
+      color: var(--ink-on-clay);
+    }
+
+    .boundaries-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .crisis-line {
+      font-family: var(--font-mono);
+      font-size: 0.81rem;
+      color: var(--ink);
+      padding-top: 10px;
+      border-top: 1px solid var(--border-clay);
+    }
+
+    /* Approach & Honest Meet-Before-Booking Strip */
+    .prose {
+      max-width: 64ch;
+    }
+
+    .prose p {
+      margin: 0 0 16px;
+      color: var(--ink);
+    }
+
+    .prose p:last-child {
+      margin-bottom: 0;
+    }
+
+    .pillars-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 30px;
+      padding-top: 26px;
+      border-top: 1px solid var(--border-sage);
+    }
+
+    .pillar__label {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--terracotta);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+
+    .pillar__text {
+      font-size: 0.93rem;
+      color: var(--ink-on-sage);
+      margin: 0;
+    }
+
+    .editorial-quote {
+      margin: 26px 0 0;
+      padding: 18px 0 0 20px;
+      border-left: 2px solid var(--terracotta);
+    }
+
+    .editorial-quote blockquote {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.2rem;
+      line-height: 1.5;
+      color: var(--pine-heading);
+    }
+
+    .editorial-quote figcaption {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--ink-on-sage);
+    }
+
+    /* Meet before booking (Video greeting + 1 honest B17 review) */
+    .trust-pair {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 32px;
+    }
+
+    .trust-panel {
+      background: var(--bg-paper-elev);
+      border: 1px solid var(--border-sage);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .trust-panel__kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--terracotta);
+      margin: 0 0 6px;
+    }
+
+    .trust-panel__title {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 500;
+      margin: 0 0 8px;
+      color: var(--pine-heading);
+    }
+
+    .trust-panel__quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.04rem;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+
+    .trust-panel__meta {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    .trust-panel__link {
+      align-self: flex-start;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--pine);
+      border-bottom: 1px solid rgba(45, 74, 62, 0.35);
+      padding-bottom: 2px;
+    }
+
+    .trust-panel__link:hover {
+      border-bottom-color: var(--pine);
+    }
+
+    /* First Session on Dark Botanical Band */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .step-item {
+      border-top: 2px solid var(--ochre-gold);
+      padding-top: 16px;
+    }
+
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--terracotta-dark);
+      margin-bottom: 8px;
+      letter-spacing: 0.04em;
+    }
+
+    .step-title {
+      font-family: var(--font-serif);
+      font-size: 1.16rem;
+      font-weight: 500;
+      margin: 0 0 8px;
+      line-height: 1.3;
+      color: var(--ink-on-dark);
+    }
+
+    .step-desc {
+      font-size: 0.92rem;
+      color: var(--ink-on-dark-sub);
+      margin: 0;
+    }
+
+    .dark-cta-row {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-pine-dim);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .dark-cta-note {
+      font-size: 0.94rem;
+      color: var(--ink-on-dark-sub);
+      margin: 0;
+      max-width: 52ch;
+    }
+
+    /* Education Timeline */
+    .experience-summary {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-bottom: 28px;
+      padding: 20px 22px;
+      background-color: var(--bg-sage);
+      border: 1px solid var(--border-sage);
+      border-radius: var(--radius-sm);
+    }
+
+    .exp-stat__num {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 500;
+      color: var(--pine-heading);
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+
+    .exp-stat__desc {
+      font-size: 0.9rem;
+      color: var(--ink-on-sage);
+      margin: 0;
+    }
+
+    .timeline {
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .timeline-row {
+      display: grid;
+      grid-template-columns: 110px minmax(0, 1fr);
+      gap: 20px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .timeline-year {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--terracotta);
+      padding-top: 2px;
+      font-weight: 500;
+    }
+
+    .timeline-content h3 {
+      font-size: 0.98rem;
+      font-weight: 500;
+      margin: 0 0 4px;
+      color: var(--ink);
+    }
+
+    .timeline-content p {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    .supervision-toggle {
+      margin-top: 18px;
+    }
+
+    .supervision-panel {
+      display: none;
+      margin-top: 12px;
+      padding: 16px 18px;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    .supervision-panel.is-open {
+      display: block;
+    }
+
+    /* Format, Pricing & Interactive Timezone Slot Picker */
+    .format-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    .price-block {
+      padding-bottom: 22px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .price-value {
+      font-family: var(--font-serif);
+      font-size: 2.35rem;
+      font-weight: 500;
+      color: var(--pine-heading);
+      line-height: 1.1;
+      margin: 0 0 6px;
+    }
+
+    .price-meta {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--terracotta);
+    }
+
+    .rules-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .rules-list li {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+      padding-left: 16px;
+      border-left: 2px solid var(--pine);
+    }
+
+    .rules-list strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .tz-widget {
+      background-color: var(--bg-paper-elev);
+      border: 1px solid var(--border-sage);
+      border-top: 3px solid var(--pine);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+    }
+
+    .tz-widget__label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--terracotta);
+      margin: 0 0 14px;
+    }
+
+    .tz-clocks {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .tz-clock__city {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+
+    .tz-clock__time {
+      font-family: var(--font-mono);
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: var(--pine-heading);
+      line-height: 1.15;
+    }
+
+    .tz-clock__zone {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+
+    .tz-diff {
+      font-size: 0.88rem;
+      color: var(--ink);
+      margin: 0 0 14px;
+    }
+
+    .slot-picker__title {
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+
+    .slot-chips {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .slot-chip {
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-paper);
+      font-family: var(--font-mono);
+      font-size: 0.79rem;
+      color: var(--ink);
+      cursor: pointer;
+      text-align: left;
+      transition: all var(--transition-fast);
+    }
+
+    .slot-chip:hover {
+      border-color: var(--pine);
+      background: var(--bg-sage);
+    }
+
+    .slot-chip.is-active {
+      background: var(--pine);
+      border-color: var(--pine);
+      color: var(--bg-paper);
+    }
+
+    .slot-result {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-paper);
+      border: 1px solid var(--border-hairline);
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+    }
+
+    .slot-status {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 500;
+    }
+
+    .slot-status--good {
+      background: var(--cat-support-bg);
+      color: var(--cat-support-fg);
+    }
+
+    .slot-status--border {
+      background: var(--ochre-bg);
+      color: var(--ochre);
+    }
+
+    .slot-status--night {
+      background: var(--cat-rel-bg);
+      color: var(--cat-rel-fg);
+    }
+
+    /* FAQ on Clay Band */
+    .faq-list {
+      border-top: 1px solid var(--border-clay);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border-clay);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 18px 0;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      cursor: pointer;
+      color: var(--pine-heading);
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 500;
+    }
+
+    .faq-trigger:hover {
+      color: var(--terracotta-deep);
+    }
+
+    .faq-plus {
+      font-family: var(--font-mono);
+      font-size: 1.1rem;
+      color: var(--terracotta-deep);
+      transition: transform var(--transition-fast);
+      flex-shrink: 0;
+    }
+
+    .faq-item.is-open .faq-plus {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 0 18px;
+      font-size: 0.95rem;
+      color: var(--ink-on-clay);
+      max-width: 64ch;
+    }
+
+    .faq-item.is-open .faq-answer {
+      display: block;
+    }
+
+    /* Articles List */
+    .article-list {
+      border-top: 1px solid var(--border-hairline);
+      margin-bottom: 22px;
+    }
+
+    .article-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 16px;
+      align-items: center;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .article-row:hover .article-row__title {
+      color: var(--terracotta);
+    }
+
+    .article-row__title {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 500;
+      margin: 0 0 4px;
+      color: var(--pine-heading);
+      transition: color var(--transition-fast);
+    }
+
+    .article-row__desc {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    .article-row__meta {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--terracotta);
+      white-space: nowrap;
+    }
+
+    /* Booking Section on Sage Band */
+    .booking-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    .booking-panel {
+      background: var(--bg-paper-elev);
+      border: 1px solid var(--border-sage);
+      border-radius: var(--radius-md);
+      padding: 26px 28px;
+    }
+
+    .context-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .context-chips:empty {
+      display: none;
+    }
+
+    .context-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--ochre-bg);
+      border: 1px solid var(--ochre-border);
+      color: var(--ochre);
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+
+    .context-chip button {
+      background: none;
+      border: none;
+      padding: 0 2px;
+      cursor: pointer;
+      color: var(--terracotta-deep);
+      font-family: var(--font-mono);
+      font-size: 0.95rem;
+      line-height: 1;
+    }
+
+    .booking-form {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .field-hint {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .field input[type="text"],
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      color: var(--ink);
+      font-size: 0.95rem;
+      transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--pine);
+      box-shadow: 0 0 0 3px var(--focus-ring);
+      outline: none;
+    }
+
+    .field.is-highlighted input,
+    .field.is-highlighted textarea {
+      border-color: var(--terracotta);
+      box-shadow: 0 0 0 3px rgba(140, 75, 48, 0.22);
+    }
+
+    .field textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .consent-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    .consent-row input[type="checkbox"] {
+      margin-top: 3px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--pine);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .inline-doc-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      color: var(--pine);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
+      font-size: inherit;
+    }
+
+    .band-dark .inline-doc-btn {
+      color: var(--ochre-gold);
+    }
+
+    .form-error {
+      display: none;
+      padding: 10px 14px;
+      background: var(--bg-clay);
+      border-left: 3px solid var(--terracotta-deep);
+      color: var(--terracotta-deep);
+      font-size: 0.88rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+
+    .form-error.is-visible {
+      display: block;
+    }
+
+    .booking-result {
+      display: none;
+      padding: 6px 0 0;
+    }
+
+    .booking-result.is-visible {
+      display: block;
+    }
+
+    .booking-result h3 {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      font-weight: 500;
+      margin: 0 0 10px;
+      color: var(--pine-heading);
+    }
+
+    .booking-preview {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      white-space: pre-wrap;
+      margin: 14px 0 18px;
+      color: var(--ink);
+    }
+
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .direct-channels h3 {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 500;
+      margin: 0 0 10px;
+      color: var(--pine-heading);
+    }
+
+    .direct-channels p {
+      font-size: 0.9rem;
+      color: var(--ink-on-sage);
+      margin: 0 0 18px;
+    }
+
+    .channel-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .channel-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 15px;
+      background: var(--bg-paper-elev);
+      border: 1px solid var(--border-sage);
+      border-radius: var(--radius-sm);
+      transition: border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .channel-link:hover {
+      border-color: var(--pine);
+      background: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .channel-link__name {
+      font-weight: 500;
+      font-size: 0.94rem;
+      display: block;
+      color: var(--pine-heading);
+    }
+
+    .channel-link__note {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      display: block;
+    }
+
+    .channel-link__arrow {
+      font-family: var(--font-mono);
+      color: var(--terracotta);
+    }
+
+    /* Footer on Dark Botanical Band */
+    .site-footer {
+      padding: 44px 0 56px;
+      font-size: 0.86rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    .footer-legal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      justify-content: flex-end;
+    }
+
+    .footer-meta {
+      margin-top: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-on-dark-sub);
+    }
+
+    /* Sticky Mobile CTA Bar */
+    .mobile-sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 18px calc(10px + env(safe-area-inset-bottom));
+      background: var(--bg-pine-deep);
+      color: var(--ink-on-dark);
+      border-top: 1px solid var(--border-pine-dim);
+      transform: translateY(110%);
+      transition: transform 240ms ease;
+    }
+
+    .mobile-sticky-bar.is-visible {
+      transform: translateY(0);
+    }
+
+    .mobile-sticky-bar__price {
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      color: var(--ink-on-dark);
+    }
+
+    .mobile-sticky-bar__sub {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--ink-on-dark-sub);
+    }
+
+    /* Modal Dialog */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(30, 36, 33, 0.58);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.is-open {
+      display: flex;
+    }
+
+    .modal-panel {
+      background: var(--bg-paper-elev);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      max-width: 660px;
+      width: 100%;
+      max-height: 82vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border-hairline);
+      background: var(--bg-sage);
+    }
+
+    .modal-header h2 {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      font-weight: 500;
+      margin: 0;
+      color: var(--pine-heading);
+    }
+
+    .modal-close {
+      background: var(--bg-paper-elev);
+      border: 1px solid var(--border-sage);
+      border-radius: var(--radius-sm);
+      width: 34px;
+      height: 34px;
+      cursor: pointer;
+      font-size: 1.1rem;
+      line-height: 1;
+      color: var(--pine-heading);
+    }
+
+    .modal-body {
+      padding: 20px 22px 24px;
+      overflow-y: auto;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    .modal-body p {
+      margin: 0 0 12px;
+    }
+
+    .modal-body ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 20px;
+      z-index: 90;
+      background: var(--bg-pine-deep);
+      color: var(--ink-on-dark);
+      border: 1px solid var(--ochre-gold);
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 200ms ease, transform 200ms ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .nav-links {
+        display: none;
+      }
+      .menu-toggle {
+        display: inline-flex;
+      }
+      .editorial-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+      .margin-note {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 12px;
+        align-items: baseline;
+      }
+      .margin-note__tag {
+        margin-bottom: 0;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 34px;
+      }
+      .portrait-wrap {
+        max-width: 390px;
+      }
+      .steps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .format-grid,
+      .booking-grid,
+      .trust-pair {
+        grid-template-columns: 1fr;
+        gap: 26px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .mobile-sticky-bar {
+        display: flex;
+      }
+      .site-footer {
+        padding-bottom: 92px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 18px;
+      }
+      .section {
+        padding: 48px 0;
+      }
+      .hero {
+        padding: 32px 0 46px;
+      }
+      .pillars-row,
+      .experience-summary,
+      .steps-grid,
+      .form-row-2,
+      .footer-grid,
+      .slot-chips {
+        grid-template-columns: 1fr;
+      }
+      .footer-legal-links {
+        justify-content: flex-start;
+      }
+      .timeline-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+      .article-row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+      .request-trigger {
+        grid-template-columns: 28px minmax(0, 1fr) auto;
+      }
+      .request-body {
+        padding-left: 0;
+      }
+      .booking-panel {
+        padding: 20px 18px;
+      }
+      .header-actions .btn-primary {
+        padding: 8px 12px;
+        font-size: 0.84rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Светлана Романцова</a>
+
+      <nav aria-label="Основная навигация">
+        <ul class="nav-links">
+          <li><a href="#requests">Запросы</a></li>
+          <li><a href="#approach">Подход</a></li>
+          <li><a href="#first-session">Первая сессия</a></li>
+          <li><a href="#education">Образование</a></li>
+          <li><a href="#format">Стоимость</a></li>
+          <li><a href="#faq">Вопросы</a></li>
+          <li><a href="#articles">Статьи</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#booking" class="btn btn-primary btn-sm">Записаться</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Открыть меню">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul class="mobile-nav-list">
+        <li><a href="#requests">С чем можно прийти</a></li>
+        <li><a href="#approach">О подходе и обо мне</a></li>
+        <li><a href="#first-session">Как проходит первая сессия</a></li>
+        <li><a href="#education">Образование и опыт</a></li>
+        <li><a href="#format">Формат и стоимость</a></li>
+        <li><a href="#faq">Частые вопросы</a></li>
+        <li><a href="#articles">Статьи на B17</a></li>
+        <li><a href="#booking">Записаться на встречу</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO -->
+    <section class="hero" id="heroSection">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Психологическое консультирование · Якутск и онлайн</p>
+          <h1 class="hero-title">Живой диалог без оценок, диагнозов и навязанной <em>«лучшей версии себя»</em></h1>
+          <p class="hero-subtitle">
+            Меня зовут Светлана Романцова. Я работаю в экзистенциально-гуманистическом подходе: помогаю слышать себя, проживать сложные чувства и выстраивать бережные отношения с собой и близкими. Опираюсь на базовое медицинское образование и опыт врача-психиатра, но работаю без рецептов и ярлыков — в вашем темпе.
+          </p>
+
+          <div class="hero-tags">
+            <span class="tag-pill tag-pill--sage">60 минут · 5 000 ₽</span>
+            <span class="tag-pill tag-pill--ochre">Очно в Якутске и онлайн</span>
+            <span class="tag-pill tag-pill--clay">МСК+6 (UTC+9)</span>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#booking" class="btn btn-primary">Записаться на первую встречу</a>
+            <a href="#first-session" class="btn btn-ghost">Как проходит первая сессия ↓</a>
+          </div>
+        </div>
+
+        <!-- Замените заглушку на реальный портрет Светланы (рекомендуется JPG/WebP от 800×1000 px) -->
+        <div class="portrait-wrap">
+          <div class="portrait-card" id="portraitCard">
+            <img id="portraitPreviewImg" class="portrait-card__img" alt="Портрет Светланы Романцовой" />
+            <div class="portrait-placeholder">
+              <svg class="portrait-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3"/>
+                <path d="M32 48V20" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                <path d="M32 38C25 38 20 33 20 26C27 26 32 31 32 38Z" stroke="currentColor" stroke-width="1.3"/>
+                <path d="M32 31C39 31 44 26 44 19C37 19 32 24 32 31Z" stroke="currentColor" stroke-width="1.3"/>
+              </svg>
+              <p class="portrait-placeholder__title">Место для портрета Светланы</p>
+              <p class="portrait-placeholder__note">
+                Живой портрет при дневном свете от 800×1000 px (вместо размытой версии 241 px на старом сайте).
+              </p>
+            </div>
+            <div class="portrait-controls">
+              <span id="portraitStatus">Формат 4:5 · без ретуши</span>
+              <div>
+                <input type="file" id="portraitFileInput" accept="image/*" class="sr-only" />
+                <button type="button" class="portrait-upload-btn" id="portraitUploadBtn">Примерить фото</button>
+                <button type="button" class="portrait-upload-btn" id="portraitResetBtn" hidden>Сбросить</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. REQUESTS (Color-coded categories + quick handoff to form) -->
+    <section class="section band-elev" id="requests">
+      <div class="container editorial-grid">
+        <aside class="margin-note">
+          <span class="margin-note__tag">01 / Запросы</span>
+          Три смысловые группы. Нажмите на фразу, чтобы прочитать отклик или сразу перенести тему в заявку.
+        </aside>
+
+        <div class="reveal">
+          <h2 class="section-title">С какими запросами ко мне обращаются</h2>
+          <p class="section-lead">
+            Не обязательно приходить с готовой формулировкой из учебника. Часто всё начинается с простого ощущения, что прежний способ жить больше не работает.
+          </p>
+
+          <div class="filter-bar" role="tablist" aria-label="Фильтр запросов">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">Все темы</button>
+            <button type="button" class="filter-pill" data-filter="meaning" role="tab" aria-selected="false">
+              <span class="filter-dot" style="background: var(--cat-support-dot);"></span>Опора и смысл
+            </button>
+            <button type="button" class="filter-pill" data-filter="trauma" role="tab" aria-selected="false">
+              <span class="filter-dot" style="background: var(--cat-anxiety-dot);"></span>Тревога и травма
+            </button>
+            <button type="button" class="filter-pill" data-filter="relations" role="tab" aria-selected="false">
+              <span class="filter-dot" style="background: var(--cat-rel-dot);"></span>Отношения и чувства
+            </button>
+          </div>
+
+          <div class="request-list" id="requestList">
+            <article class="request-item is-open" data-category="meaning" data-topic="Потеря радости и поиск своих желаний">
+              <button type="button" class="request-trigger" aria-expanded="true">
+                <span class="request-num">01</span>
+                <span class="request-quote">«Меня ничего не радует, и я не могу понять, чего хочу»</span>
+                <span class="request-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="request-body">
+                Ощущение потерянности, усталости и жизни «на автопилоте». На встречах мы не ищем искусственную мотивацию, а постепенно возвращаем контакт с собственным голосом, желаниями и тем, что действительно имеет для вас значение.
+                <div class="request-footer">
+                  <span class="cat-badge cat-badge--meaning">Опора и смысл</span>
+                  <button type="button" class="discuss-topic-btn">Обсудить этот запрос →</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="request-item" data-category="trauma" data-topic="Постоянная тревога, злость и самокритика">
+              <button type="button" class="request-trigger" aria-expanded="false">
+                <span class="request-num">02</span>
+                <span class="request-quote">«Я всё время тревожусь, злюсь, плачу или ругаю себя»</span>
+                <span class="request-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="request-body">
+                Постоянное внутреннее напряжение и самокритика истощают силы. Вместе исследуем, что стоит за этими реакциями, учимся замечать их до того, как они накрывают, и находить более бережные способы обходиться с собой.
+                <div class="request-footer">
+                  <span class="cat-badge cat-badge--trauma">Тревога и травма</span>
+                  <button type="button" class="discuss-topic-btn">Обсудить этот запрос →</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="request-item" data-category="trauma" data-topic="Последствия тяжёлого прошлого опыта">
+              <button type="button" class="request-trigger" aria-expanded="false">
+                <span class="request-num">03</span>
+                <span class="request-quote">«Прошлый опыт не отпускает меня»</span>
+                <span class="request-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="request-body">
+                Последствия тяжёлых событий, жестокого обращения или насилия. Мы не пытаемся «стереть память» силой — работаем бережно, в безопасном темпе, чтобы прошлое перестало определять то, как вы чувствуете себя сегодня.
+                <div class="request-footer">
+                  <span class="cat-badge cat-badge--trauma">Тревога и травма</span>
+                  <button type="button" class="discuss-topic-btn">Обсудить этот запрос →</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="request-item" data-category="trauma" data-topic="Проживание боли, утраты или резких перемен">
+              <button type="button" class="request-trigger" aria-expanded="false">
+                <span class="request-num">04</span>
+                <span class="request-quote">«Мне очень больно, и я не знаю, как это пережить»</span>
+                <span class="request-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="request-body">
+                Утрата близкого, развод, резкие перемены или крушение привычной опоры. Пространство, где не нужно «держаться» и быстро приходить в норму — можно горевать и постепенно находить почву под ногами.
+                <div class="request-footer">
+                  <span class="cat-badge cat-badge--trauma">Тревога и травма</span>
+                  <button type="button" class="discuss-topic-btn">Обсудить этот запрос →</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="request-item" data-category="relations" data-topic="Эмоциональная пустота и замороженность чувств">
+              <button type="button" class="request-trigger" aria-expanded="false">
+                <span class="request-num">05</span>
+                <span class="request-quote">«Я ничего не чувствую — внутри пустота и скука»</span>
+                <span class="request-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="request-body">
+                Эмоциональная замороженность (алекситимия) часто возникает как защита от перегрузки. Без давления и спешки возвращаем чувствительность и способность распознавать свои состояния и потребности.
+                <div class="request-footer">
+                  <span class="cat-badge cat-badge--relations">Отношения и чувства</span>
+                  <button type="button" class="discuss-topic-btn">Обсудить этот запрос →</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="request-item" data-category="meaning" data-topic="Страх, сомнения и внутренние запреты">
+              <button type="button" class="request-trigger" aria-expanded="false">
+                <span class="request-num">06</span>
+                <span class="request-quote">«Хочу, но не могу себе позволить — всё время останавливаю себя»</span>
+                <span class="request-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="request-body">
+                Страх, сомнения, внутренние запреты и привычка откладывать свою жизнь «на потом». Разбираем скрытые убеждения и сценарии, которые когда-то защищали вас, а теперь мешают двигаться к желаемому.
+                <div class="request-footer">
+                  <span class="cat-badge cat-badge--meaning">Опора и смысл</span>
+                  <button type="button" class="discuss-topic-btn">Обсудить этот запрос →</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="request-item" data-category="relations" data-topic="Сложности в отношениях и личных границах">
+              <button type="button" class="request-trigger" aria-expanded="false">
+                <span class="request-num">07</span>
+                <span class="request-quote">Сложности в отношениях с партнёром, родителями, детьми или друзьями</span>
+                <span class="request-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="request-body">
+                Повторяющиеся конфликты, страх близости, трудности с личными границами и переживание расставания. Человек постоянно пребывает в отношениях — и когда меняется качество контакта с собой, меняется и контакт с другими.
+                <div class="request-footer">
+                  <span class="cat-badge cat-badge--relations">Отношения и чувства</span>
+                  <button type="button" class="discuss-topic-btn">Обсудить этот запрос →</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="boundaries-box">
+            <h3>Границы моей работы</h3>
+            <p>
+              Я занимаюсь <strong>психологическим консультированием</strong>: не оказываю медицинские услуги, не ставлю диагнозы, не назначаю и не отменяю лекарственные препараты. Я не работаю с острыми психотическими состояниями, тяжёлыми химическими зависимостями и активным суицидальным риском без сопровождения профильного врача — при необходимости помогу сориентироваться, к какому врачу лучше обратиться.
+            </p>
+            <p class="crisis-line">
+              Если сейчас острое кризисное состояние и нужна срочная помощь: Единый телефон экстренной психологической помощи МЧС РФ — 8 (495) 989-50-50 (круглосуточно) или служба 112.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. APPROACH ON SAGE BAND + HONEST VIDEO & REVIEW -->
+    <section class="section band-sage" id="approach">
+      <div class="container editorial-grid">
+        <aside class="margin-note">
+          <span class="margin-note__tag">02 / Подход</span>
+          Экзистенциально-гуманистическое направление, элементы ЭОТ и ОРКТ.
+        </aside>
+
+        <div class="reveal">
+          <h2 class="section-title">О подходе и о том, почему я ушла из психиатрии в живой диалог</h2>
+          <div class="prose">
+            <p>
+              Мой путь в психологию начался с медицинского института и ординатуры по психиатрии. Несколько лет я работала врачом-психиатром, но со временем почувствовала, что мне гораздо ближе живой, равный разговор с человеком — без рецептов и клинических ярлыков.
+            </p>
+            <p>
+              Сегодня я завершила врачебную практику и занимаюсь только психологическим консультированием. При этом медицинский опыт остаётся важной опорой: я не пугаюсь сложных переживаний и умею вовремя заметить границу, где человеку действительно нужна поддержка врача.
+            </p>
+            <p>
+              Я с большим уважением и теплотой отношусь к каждому, кто решается прийти на первую встречу. Хорошо понимаю, сколько смелости требует шаг навстречу изменениям, и готова стать для вас надёжной, внимательной опорой на этом пути.
+            </p>
+          </div>
+
+          <div class="pillars-row">
+            <div>
+              <div class="pillar__label">Без «успешного успеха»</div>
+              <p class="pillar__text">Консультирование — это не попытка сделать из вас «лучшую версию себя», а возможность встретиться с собой настоящим.</p>
+            </div>
+            <div>
+              <div class="pillar__label">Безопасное пространство</div>
+              <p class="pillar__text">Конфиденциальность, принятие и отсутствие оценок — здесь можно злиться, сомневаться, плакать или молчать.</p>
+            </div>
+            <div>
+              <div class="pillar__label">Профессиональная гигиена</div>
+              <p class="pillar__text">Регулярно прохожу личную терапию и супервизию, чтобы сохранять ясность и качество работы с каждым клиентом.</p>
+            </div>
+          </div>
+
+          <svg class="botanical-divider" width="120" height="24" viewBox="0 0 120 24" fill="none" aria-hidden="true">
+            <line x1="0" y1="12" x2="46" y2="12" stroke="currentColor" stroke-width="1" stroke-opacity="0.45"/>
+            <path d="M60 4C63 8 63 16 60 20C57 16 57 8 60 4Z" stroke="currentColor" stroke-width="1"/>
+            <path d="M52 12C55 9 58 9 60 12C58 15 55 15 52 12Z" stroke="currentColor" stroke-width="1"/>
+            <path d="M68 12C65 9 62 9 60 12C62 15 65 15 68 12Z" stroke="currentColor" stroke-width="1"/>
+            <line x1="74" y1="12" x2="120" y2="12" stroke="currentColor" stroke-width="1" stroke-opacity="0.45"/>
+          </svg>
+
+          <figure class="editorial-quote">
+            <blockquote>
+              «Научиться всматриваться в себя и в свою жизнь — это одна из важнейших возможностей стать значимым для себя. Минуты интимности с самим собой — оазис аутентичности в мире, требующем стандартизации и похожести».
+            </blockquote>
+            <figcaption>— Офра Майзельс</figcaption>
+          </figure>
+
+          <div class="trust-pair">
+            <div class="trust-panel">
+              <div>
+                <p class="trust-panel__kicker">Познакомиться до записи</p>
+                <h3 class="trust-panel__title">Видеоприветствие на B17</h3>
+                <p class="trust-panel__meta">
+                  Короткое видео, где можно услышать мой голос, ритм речи и манеру общения ещё до первой консультации.
+                </p>
+              </div>
+              <a href="https://www.b17.ru/romancova_svetlana/" target="_blank" rel="noopener noreferrer" class="trust-panel__link">
+                Открыть видеоприветствие на B17 →
+              </a>
+            </div>
+
+            <div class="trust-panel">
+              <div>
+                <p class="trust-panel__kicker">Отзыв клиента · B17.ru</p>
+                <p class="trust-panel__quote">
+                  «Спасибо большое, Светлана, за помощь! Ваша консультация очень помогла мне и поддержала в трудной ситуации».
+                </p>
+                <p class="trust-panel__meta">
+                  Анна · 27 июля 2025. Пока это единственный публичный отзыв на B17 — я не публикую чужие или придуманные тексты.
+                </p>
+              </div>
+              <a href="https://www.b17.ru/romancova_svetlana/" target="_blank" rel="noopener noreferrer" class="trust-panel__link">
+                Проверить источник на B17 →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FIRST SESSION ON DARK BOTANICAL BAND -->
+    <section class="section band-dark" id="first-session">
+      <svg class="botanical-sprig" width="150" height="230" viewBox="0 0 140 220" fill="none" aria-hidden="true">
+        <path d="M120 215C105 155 82 100 32 18" stroke="currentColor" stroke-width="1"/>
+        <path d="M98 152C76 146 66 130 62 114C80 120 92 134 98 152Z" stroke="currentColor" stroke-width="1"/>
+        <path d="M84 118C104 108 112 92 114 76C98 84 88 99 84 118Z" stroke="currentColor" stroke-width="1"/>
+        <path d="M63 76C42 71 33 57 30 42C47 47 58 60 63 76Z" stroke="currentColor" stroke-width="1"/>
+        <path d="M52 54C69 44 75 30 76 16C62 24 55 37 52 54Z" stroke="currentColor" stroke-width="1"/>
+      </svg>
+
+      <div class="container editorial-grid">
+        <aside class="margin-note">
+          <span class="margin-note__tag">03 / Первая встреча</span>
+          60 минут · можно без готового запроса и без обязательства покупать пакет.
+        </aside>
+
+        <div class="reveal">
+          <h2 class="section-title">Как проходит первая сессия</h2>
+          <p class="section-lead">
+            Волноваться перед первой встречей — абсолютно нормально. Вам не нужно «правильно» формулировать проблему или готовить список тем заранее.
+          </p>
+
+          <div class="steps-grid">
+            <div class="step-item">
+              <div class="step-num">Шаг 01</div>
+              <h3 class="step-title">Спокойный первый контакт</h3>
+              <p class="step-desc">Вы пишете в удобный канал или оставляете короткую заявку — достаточно фразы «хочу на консультацию». Согласуем время и формат.</p>
+            </div>
+
+            <div class="step-item">
+              <div class="step-num">Шаг 02</div>
+              <h3 class="step-title">Знакомство в вашем темпе</h3>
+              <p class="step-desc">На встрече (60 минут) мы знакомимся, я задаю мягкие уточняющие вопросы. Можно говорить сбивчиво, делать паузы и задавать любые вопросы мне.</p>
+            </div>
+
+            <div class="step-item">
+              <div class="step-num">Шаг 03</div>
+              <h3 class="step-title">Проясняем, что происходит</h3>
+              <p class="step-desc">Намечаем, какие чувства, паттерны и потребности сейчас на первом плане, и проверяем, комфортно ли нам в диалоге друг с другом.</p>
+            </div>
+
+            <div class="step-item">
+              <div class="step-num">Шаг 04</div>
+              <h3 class="step-title">Решение без давления</h3>
+              <p class="step-desc">В конце договариваемся о ритме дальнейших встреч — или спокойно завершаем знакомство, если почувствуете, что нужен другой специалист.</p>
+            </div>
+          </div>
+
+          <div class="dark-cta-row">
+            <p class="dark-cta-note">
+              Не уверены, с чего начать? Можно сначала просто задать короткий вопрос в переписке — это ни к чему не обязывает.
+            </p>
+            <a href="#booking" class="btn btn-ochre">Перейти к записи →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION & EXPERIENCE -->
+    <section class="section band-elev" id="education">
+      <div class="container editorial-grid">
+        <aside class="margin-note">
+          <span class="margin-note__tag">04 / Квалификация</span>
+          Базовое медобразование + 2 900 часов профильных программ.
+        </aside>
+
+        <div class="reveal">
+          <h2 class="section-title">Образование и опыт</h2>
+
+          <div class="experience-summary">
+            <div>
+              <div class="exp-stat__num">8+ лет</div>
+              <p class="exp-stat__desc">общий опыт в сфере ментального здоровья (врачебная практика психиатра с 2017 г. и последующая частная практика)</p>
+            </div>
+            <div>
+              <div class="exp-stat__num">с 2022 года</div>
+              <p class="exp-stat__desc">фокус на психологическом консультировании и экзистенциально-гуманистической терапии</p>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-row">
+              <div class="timeline-year">2023–2026</div>
+              <div class="timeline-content">
+                <h3>Институт психотерапии и консультирования «Гармония», Санкт-Петербург</h3>
+                <p>Трёхгодичная программа «Международная школа психотерапии, консультирования и ведения групп» (1 450 часов, квалификация: психолог-консультант).</p>
+              </div>
+            </div>
+
+            <div class="timeline-row">
+              <div class="timeline-year">2022–2023</div>
+              <div class="timeline-content">
+                <h3>Институт психотерапии и медицинской психологии им. Б.Д. Карвасарского, Санкт-Петербург</h3>
+                <p>Профессиональная переподготовка по программе «Психотерапия» (1 450 часов).</p>
+              </div>
+            </div>
+
+            <div class="timeline-row">
+              <div class="timeline-year">2020</div>
+              <div class="timeline-content">
+                <h3>Новосибирский государственный медицинский университет (НГМУ)</h3>
+                <p>Повышение квалификации по специальности «Психиатрия».</p>
+              </div>
+            </div>
+
+            <div class="timeline-row">
+              <div class="timeline-year">2015–2017</div>
+              <div class="timeline-content">
+                <h3>Северо-Восточный федеральный университет им. М.К. Аммосова (СВФУ)</h3>
+                <p>Ординатура по специальности «Психиатрия» (квалификация: врач-психиатр).</p>
+              </div>
+            </div>
+
+            <div class="timeline-row">
+              <div class="timeline-year">2009–2015</div>
+              <div class="timeline-content">
+                <h3>СВФУ им. М.К. Аммосова, Медицинский институт</h3>
+                <p>Высшее медицинское образование, специальность «Лечебное дело» (квалификация: врач).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="supervision-toggle">
+            <button type="button" class="btn btn-secondary btn-sm" id="supervisionBtn" aria-expanded="false" aria-controls="supervisionPanel">
+              Личная терапия, супервизия и дипломы ↓
+            </button>
+            <div class="supervision-panel" id="supervisionPanel">
+              Помимо основного образования я регулярно прохожу личную терапию, индивидуальные и групповые супервизии, а также профильные лекции и семинары. Оригиналы и копии дипломов о высшем образовании и переподготовке предоставляются по запросу перед первой встречей или на сайте после добавления сканов.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FORMAT, COST & INTERACTIVE SLOT CONVERTER -->
+    <section class="section band-paper" id="format">
+      <div class="container editorial-grid">
+        <aside class="margin-note">
+          <span class="margin-note__tag">05 / Формат и цена</span>
+          Якутск (UTC+9 / МСК+6) · проверьте удобное окно по своему времени.
+        </aside>
+
+        <div class="reveal">
+          <h2 class="section-title">Формат работы, стоимость и правила</h2>
+
+          <div class="format-grid">
+            <div>
+              <div class="price-block">
+                <p class="price-value">5 000 ₽</p>
+                <div class="price-meta">Индивидуальная консультация · 60 минут · очно или онлайн</div>
+              </div>
+
+              <ul class="rules-list">
+                <li><strong>Очно в Якутске:</strong> комфортный приватный кабинет; точный адрес и ориентиры отправляю лично после подтверждения записи.</li>
+                <li><strong>Онлайн из любой точки мира:</strong> видеосвязь на удобной и стабильно работающей платформе (Яндекс Телемост, Zoom или Google Meet — выбираем при записи).</li>
+                <li><strong>Оплата и чек:</strong> работаю официально как самозанятая (НПД), после каждой оплаты направляю официальный чек из «Мой налог» («психологическая консультация»).</li>
+                <li><strong>Перенос и отмена:</strong> бесплатный перенос или отмена — не позднее чем за 24 часа до начала встречи, чтобы время не пропадало зря (детали фиксируются в договоре оферты).</li>
+              </ul>
+            </div>
+
+            <div class="tz-widget" aria-live="polite">
+              <p class="tz-widget__label">Подборщик времени · Якутск ↔ ваше время</p>
+              <div class="tz-clocks">
+                <div>
+                  <div class="tz-clock__city">Сейчас в Якутске</div>
+                  <div class="tz-clock__time" id="yakutskTime">--:--</div>
+                  <div class="tz-clock__zone">UTC+9 · МСК+6</div>
+                </div>
+                <div>
+                  <div class="tz-clock__city">Ваше время</div>
+                  <div class="tz-clock__time" id="localTime">--:--</div>
+                  <div class="tz-clock__zone" id="localZone">Определяется...</div>
+                </div>
+              </div>
+              <p class="tz-diff" id="tzDiffText">Сверяю разницу во времени...</p>
+
+              <p class="slot-picker__title">Когда вам обычно удобно по вашему времени?</p>
+              <div class="slot-chips" id="slotChips" role="group" aria-label="Ориентировочное время по часовому поясу посетителя">
+                <button type="button" class="slot-chip" data-local-hour="9">Утро · 09:00</button>
+                <button type="button" class="slot-chip is-active" data-local-hour="13">День · 13:00</button>
+                <button type="button" class="slot-chip" data-local-hour="18">Вечер · 18:00</button>
+                <button type="button" class="slot-chip" data-local-hour="20">Поздний вечер · 20:00</button>
+              </div>
+
+              <div class="slot-result" id="slotResultBox">
+                <div id="slotResultLine">Расчёт времени в Якутске...</div>
+                <span class="slot-status slot-status--good" id="slotStatusBadge">Обычно удобно</span>
+              </div>
+
+              <button type="button" class="btn btn-terracotta btn-sm" id="applySlotBtn">
+                Выбрать это окно в заявке →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ ON WARM CLAY BAND -->
+    <section class="section band-clay" id="faq">
+      <div class="container editorial-grid">
+        <aside class="margin-note">
+          <span class="margin-note__tag">06 / Частые вопросы</span>
+          Честные ответы на то, что обычно тревожит перед первой встречей.
+        </aside>
+
+        <div class="reveal">
+          <h2 class="section-title">Если есть сомнения перед записью</h2>
+
+          <div class="faq-list" id="faqList">
+            <article class="faq-item is-open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>А если я буду молчать, собьюсь или расплачусь?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                Это нормально и ничего не портит. Плакать, злиться, замолкать или не знать, с чего начать, — естественная часть работы. Я не тороплю, не оцениваю и мягко помогу вопросами, если станет трудно говорить.
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Сколько встреч понадобится?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                Заранее это не предсказать: кому-то хватает нескольких встреч, чтобы прояснить конкретную ситуацию, кому-то важна длительная опора. Мы не заключаем обязательный контракт на пакет сессий — вы в любой момент можете остановиться.
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Можно ли совмещать консультации с психиатром и лекарствами?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                Да. Я не веду врачебный приём и не назначаю препараты, но бережно работаю параллельно с терапией, которую ведёт ваш врач. Если на встрече станет ясно, что нужна дополнительная консультация врача, я честно и спокойно скажу об этом.
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Точно ли всё конфиденциально?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                Да. Всё, что звучит на консультации, остаётся между нами. Исключения — только предусмотренные законом ситуации прямой угрозы жизни и здоровью, о которых я открыто предупреждаю до начала работы.
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Что нужно подготовить к первой онлайн-встрече?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                Тихое место, где вас не перебьют в течение часа, наушники и стакан воды. Чёткий запрос формулировать не обязательно — можно прийти просто с ощущением, что «что-то не так».
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ARTICLES ON B17 -->
+    <section class="section band-elev" id="articles">
+      <div class="container editorial-grid">
+        <aside class="margin-note">
+          <span class="margin-note__tag">07 / Тексты</span>
+          30 авторских публикаций на B17 — лучший способ почувствовать мою интонацию до встречи.
+        </aside>
+
+        <div class="reveal">
+          <h2 class="section-title">Избранные статьи</h2>
+          <p class="section-lead">
+            Если хочется сначала присмотреться к моему стилю мышления и речи, почитайте несколько коротких текстов.
+          </p>
+
+          <div class="article-list">
+            <a href="https://www.b17.ru/article/pervaya_sessiyachego_zhdat_/" target="_blank" rel="noopener noreferrer" class="article-row">
+              <div>
+                <h3 class="article-row__title">Первая сессия. Чего ждать?</h3>
+                <p class="article-row__desc">Подробно и честно о том, как проходит первая встреча, почему волноваться нормально и нужно ли готовить запрос заранее.</p>
+              </div>
+              <span class="article-row__meta">Читать на B17 →</span>
+            </a>
+
+            <a href="https://www.b17.ru/romancova_svetlana/#article" target="_blank" rel="noopener noreferrer" class="article-row">
+              <div>
+                <h3 class="article-row__title">Психотерапия — это не…</h3>
+                <p class="article-row__desc">О мифах вокруг терапии: почему она не делает из вас «идеальную версию», а помогает встретиться с собой настоящим.</p>
+              </div>
+              <span class="article-row__meta">Архив B17 →</span>
+            </a>
+
+            <a href="https://www.b17.ru/romancova_svetlana/#article" target="_blank" rel="noopener noreferrer" class="article-row">
+              <div>
+                <h3 class="article-row__title">Почему я ничего не чувствую?</h3>
+                <p class="article-row__desc">Об эмоциональной слепоте (алекситимии), защитной заморозке и бережном возвращении к своим чувствам.</p>
+              </div>
+              <span class="article-row__meta">Архив B17 →</span>
+            </a>
+
+            <a href="https://www.b17.ru/romancova_svetlana/#article" target="_blank" rel="noopener noreferrer" class="article-row">
+              <div>
+                <h3 class="article-row__title">Что мешает нам строить близкие отношения?</h3>
+                <p class="article-row__desc">Почему мы одновременно так хотим тепла и принятия — и в то же время боимся подпустить другого ближе.</p>
+              </div>
+              <span class="article-row__meta">Архив B17 →</span>
+            </a>
+          </div>
+
+          <a href="https://www.b17.ru/romancova_svetlana/#article" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+            Все 30 публикаций на B17.ru →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. BOOKING ON SAGE BAND -->
+    <section class="section band-sage" id="booking">
+      <div class="container editorial-grid">
+        <aside class="margin-note">
+          <span class="margin-note__tag">08 / Запись</span>
+          Отвечаю лично в течение дня с учётом времени Якутска (МСК+6).
+        </aside>
+
+        <div class="reveal">
+          <h2 class="section-title">Записаться на встречу или задать вопрос</h2>
+          <p class="section-lead">
+            Заполните короткую форму ниже или напишите напрямую в удобный мессенджер. Заявка ни к чему не обязывает — мы сначала спокойно уточним детали и подберём время.
+          </p>
+
+          <div class="booking-grid">
+            <div class="booking-panel">
+              <div class="context-chips" id="contextChips" aria-live="polite"></div>
+
+              <form class="booking-form" id="bookingForm" novalidate>
+                <div class="form-row-2">
+                  <div class="field" id="nameFieldWrap">
+                    <label for="clientName">Как к вам обращаться *</label>
+                    <input type="text" id="clientName" name="clientName" placeholder="Имя или псевдоним" autocomplete="given-name" required />
+                  </div>
+
+                  <div class="field">
+                    <label for="sessionFormat">Формат встречи</label>
+                    <select id="sessionFormat" name="sessionFormat">
+                      <option value="Онлайн">Онлайн (видеосвязь)</option>
+                      <option value="Очно в Якутске">Очно в Якутске</option>
+                      <option value="Пока не решил(а)">Пока не определился(ась)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="replyChannel">Куда вам удобнее ответить *</label>
+                    <select id="replyChannel" name="replyChannel">
+                      <option value="Telegram">Telegram</option>
+                      <option value="Max">Мессенджер Max</option>
+                      <option value="Почта">Электронная почта</option>
+                    </select>
+                  </div>
+
+                  <div class="field">
+                    <label for="clientContact">Ваш контакт *</label>
+                    <input type="text" id="clientContact" name="clientContact" placeholder="@username, телефон или email" required />
+                  </div>
+                </div>
+
+                <div class="field" id="noteFieldWrap">
+                  <label for="clientNote">Коротко о запросе или удобном времени (необязательно)</label>
+                  <textarea id="clientNote" name="clientNote" placeholder="Можно оставить пустым — достаточно просто записаться. Пожалуйста, не указывайте в форме медицинские диагнозы и названия препаратов."></textarea>
+                  <span class="field-hint">Соблюдаем требования 152-ФЗ: подробности состояния обсуждаем только лично на встрече.</span>
+                </div>
+
+                <label class="consent-row">
+                  <input type="checkbox" id="pdConsent" name="pdConsent" />
+                  <span>
+                    Я даю отдельное <button type="button" class="inline-doc-btn" data-modal="consent">согласие на обработку персональных данных</button> для связи по поводу консультации и ознакомлен(а) с <button type="button" class="inline-doc-btn" data-modal="privacy">политикой конфиденциальности</button>.
+                  </span>
+                </label>
+
+                <div class="form-error" id="formError" role="alert"></div>
+
+                <div>
+                  <button type="submit" class="btn btn-primary">Подготовить и отправить заявку</button>
+                </div>
+              </form>
+
+              <div class="booking-result" id="bookingResult" aria-live="polite">
+                <h3>Текст обращения готов</h3>
+                <p style="margin:0; font-size:0.92rem; color:var(--ink-muted);">
+                  Отправьте подготовленное сообщение Светлане в 1 клик через удобный канал (на РФ-хостинге к этой форме также легко подключить прямую отправку на почту или в бот).
+                </p>
+                <div class="booking-preview" id="bookingPreviewText"></div>
+                <div class="result-actions">
+                  <button type="button" class="btn btn-primary btn-sm" id="copyBookingBtn">Скопировать текст</button>
+                  <a href="https://t.me/SvetaRomancova" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" id="sendTelegramLink">Открыть Telegram</a>
+                  <a href="https://max.ru/u/f9LHodD0cOLDvUOI4a3NAhffpClKwhRbBtnB61M1D6xR71cmVv0YosAlJ-4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Открыть Max</a>
+                  <a href="mailto:romancsv@gmail.com" class="btn btn-secondary btn-sm" id="sendEmailLink">Отправить на почту</a>
+                  <button type="button" class="btn btn-ghost btn-sm" id="editBookingBtn">Изменить данные</button>
+                </div>
+              </div>
+            </div>
+
+            <aside class="direct-channels">
+              <h3>Написать напрямую</h3>
+              <p>Если не хочется заполнять форму — выберите любой привычный способ связи:</p>
+
+              <div class="channel-stack">
+                <a href="https://t.me/SvetaRomancova" target="_blank" rel="noopener noreferrer" class="channel-link">
+                  <span>
+                    <span class="channel-link__name">Telegram · @SvetaRomancova</span>
+                    <span class="channel-link__note">Удобно для переписки (в РФ возможны задержки связи)</span>
+                  </span>
+                  <span class="channel-link__arrow">→</span>
+                </a>
+
+                <a href="https://max.ru/u/f9LHodD0cOLDvUOI4a3NAhffpClKwhRbBtnB61M1D6xR71cmVv0YosAlJ-4" target="_blank" rel="noopener noreferrer" class="channel-link">
+                  <span>
+                    <span class="channel-link__name">Мессенджер Max</span>
+                    <span class="channel-link__note">Стабильная связь в РФ без замедлений</span>
+                  </span>
+                  <span class="channel-link__arrow">→</span>
+                </a>
+
+                <a href="mailto:romancsv@gmail.com?subject=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E" class="channel-link">
+                  <span>
+                    <span class="channel-link__name">romancsv@gmail.com</span>
+                    <span class="channel-link__note">Электронная почта (можно написать с любым вопросом)</span>
+                  </span>
+                  <span class="channel-link__arrow">→</span>
+                </a>
+
+                <a href="https://www.b17.ru/romancova_svetlana/" target="_blank" rel="noopener noreferrer" class="channel-link">
+                  <span>
+                    <span class="channel-link__name">Профиль на B17.ru</span>
+                    <span class="channel-link__note">Анкета, статьи, видеоприветствие и отзыв</span>
+                  </span>
+                  <span class="channel-link__arrow">→</span>
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer band-dark">
+    <div class="container footer-grid">
+      <div>
+        <div><strong>СЗ Романцова Светлана Евгеньевна</strong> · Психологическое консультирование</div>
+        <div class="footer-meta">
+          ИНН: [указать ИНН самозанятой перед публикацией] · г. Якутск · 2026
+        </div>
+        <div class="footer-meta">
+          Медицинские услуги не оказываются. Не является публичной офертой в части гарантий результата.
+        </div>
+      </div>
+
+      <div class="footer-legal-links">
+        <button type="button" class="inline-doc-btn" data-modal="privacy">Политика конфиденциальности</button>
+        <button type="button" class="inline-doc-btn" data-modal="oferta">Договор оферты</button>
+        <button type="button" class="inline-doc-btn" data-modal="consent">Согласие на обработку ПДн</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky CTA Bar (hidden on Hero and Booking) -->
+  <div class="mobile-sticky-bar" id="mobileStickyBar" aria-label="Быстрая запись">
+    <div class="mobile-sticky-bar__price">
+      5 000 ₽ · 60 мин
+      <span class="mobile-sticky-bar__sub">Якутск очно и онлайн</span>
+    </div>
+    <a href="#booking" class="btn btn-ochre btn-sm">Записаться</a>
+  </div>
+
+  <!-- Legal Modal -->
+  <div class="modal-backdrop" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 id="modalTitle">Документ</h2>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Закрыть">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* Toast Helper */
+      var toastEl = document.getElementById('toast');
+      var toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('is-visible');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('is-visible');
+        }, 2600);
+      }
+
+      /* 1. Mobile Navigation Drawer */
+      var menuToggle = document.getElementById('menuToggle');
+      var mobileDrawer = document.getElementById('mobileDrawer');
+
+      function closeDrawer() {
+        mobileDrawer.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      }
+
+      menuToggle.addEventListener('click', function () {
+        var isOpen = mobileDrawer.classList.toggle('is-open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      mobileDrawer.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeDrawer);
+      });
+
+      /* 2. Active Section Highlight & Scroll Reveal */
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+      var sections = navLinks.map(function (a) {
+        return document.querySelector(a.getAttribute('href'));
+      }).filter(Boolean);
+
+      if ('IntersectionObserver' in window && sections.length) {
+        var navObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var id = '#' + entry.target.id;
+              navLinks.forEach(function (link) {
+                link.classList.toggle('is-active', link.getAttribute('href') === id);
+              });
+            }
+          });
+        }, { rootMargin: '-35% 0px -55% 0px' });
+
+        sections.forEach(function (sec) { navObserver.observe(sec); });
+      }
+
+      var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      } else {
+        var revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+        revealEls.forEach(function (el) { revealObserver.observe(el); });
+      }
+
+      /* 3. Editorial Portrait Live Preview Uploader */
+      var portraitCard = document.getElementById('portraitCard');
+      var portraitInput = document.getElementById('portraitFileInput');
+      var portraitImg = document.getElementById('portraitPreviewImg');
+      var portraitUploadBtn = document.getElementById('portraitUploadBtn');
+      var portraitResetBtn = document.getElementById('portraitResetBtn');
+      var portraitStatus = document.getElementById('portraitStatus');
+
+      portraitUploadBtn.addEventListener('click', function () {
+        portraitInput.click();
+      });
+
+      portraitInput.addEventListener('change', function (e) {
+        var file = e.target.files && e.target.files[0];
+        if (!file) return;
+        var reader = new FileReader();
+        reader.onload = function (ev) {
+          portraitImg.src = ev.target.result;
+          portraitCard.classList.add('has-photo');
+          portraitResetBtn.hidden = false;
+          portraitStatus.textContent = 'Предпросмотр: ' + file.name.slice(0, 22);
+        };
+        reader.readAsDataURL(file);
+      });
+
+      portraitResetBtn.addEventListener('click', function () {
+        portraitImg.removeAttribute('src');
+        portraitCard.classList.remove('has-photo');
+        portraitResetBtn.hidden = true;
+        portraitInput.value = '';
+        portraitStatus.textContent = 'Формат 4:5 · без ретуши';
+      });
+
+      /* 4. Context Chips State (Topic + Time Window -> Form) */
+      var contextState = { topic: '', slot: '' };
+      var contextChipsEl = document.getElementById('contextChips');
+      var bookingSection = document.getElementById('booking');
+      var nameFieldWrap = document.getElementById('nameFieldWrap');
+      var clientNameInput = document.getElementById('clientName');
+
+      function renderContextChips() {
+        contextChipsEl.innerHTML = '';
+        if (contextState.topic) {
+          var tChip = document.createElement('span');
+          tChip.className = 'context-chip';
+          tChip.textContent = 'Тема: ' + contextState.topic + ' ';
+          var tRemove = document.createElement('button');
+          tRemove.type = 'button';
+          tRemove.setAttribute('aria-label', 'Убрать выбранную тему');
+          tRemove.textContent = '×';
+          tRemove.addEventListener('click', function () {
+            contextState.topic = '';
+            renderContextChips();
+          });
+          tChip.appendChild(tRemove);
+          contextChipsEl.appendChild(tChip);
+        }
+        if (contextState.slot) {
+          var sChip = document.createElement('span');
+          sChip.className = 'context-chip';
+          sChip.textContent = 'Окно: ' + contextState.slot + ' ';
+          var sRemove = document.createElement('button');
+          sRemove.type = 'button';
+          sRemove.setAttribute('aria-label', 'Убрать выбранное окно');
+          sRemove.textContent = '×';
+          sRemove.addEventListener('click', function () {
+            contextState.slot = '';
+            renderContextChips();
+          });
+          sChip.appendChild(sRemove);
+          contextChipsEl.appendChild(sChip);
+        }
+      }
+
+      function scrollToBookingAndFocus() {
+        bookingSection.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+        nameFieldWrap.classList.add('is-highlighted');
+        setTimeout(function () {
+          nameFieldWrap.classList.remove('is-highlighted');
+        }, 1400);
+        if (!clientNameInput.value.trim()) {
+          clientNameInput.focus({ preventScroll: true });
+        }
+      }
+
+      /* 5. Requests Filter, Accordion & "Discuss This Topic" Handoff */
+      var filterPills = Array.prototype.slice.call(document.querySelectorAll('.filter-pill'));
+      var requestItems = Array.prototype.slice.call(document.querySelectorAll('.request-item'));
+
+      filterPills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          var category = pill.getAttribute('data-filter');
+          filterPills.forEach(function (p) {
+            var active = p === pill;
+            p.classList.toggle('is-active', active);
+            p.setAttribute('aria-selected', String(active));
+          });
+          requestItems.forEach(function (item) {
+            var match = category === 'all' || item.getAttribute('data-category') === category;
+            item.hidden = !match;
+          });
+        });
+      });
+
+      requestItems.forEach(function (item) {
+        var trigger = item.querySelector('.request-trigger');
+        trigger.addEventListener('click', function () {
+          var isOpen = item.classList.toggle('is-open');
+          trigger.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        var discussBtn = item.querySelector('.discuss-topic-btn');
+        if (discussBtn) {
+          discussBtn.addEventListener('click', function () {
+            contextState.topic = item.getAttribute('data-topic') || '';
+            renderContextChips();
+            scrollToBookingAndFocus();
+            showToast('Тема добавлена в заявку');
+          });
+        }
+      });
+
+      /* 6. FAQ Accordions */
+      var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+      faqItems.forEach(function (item) {
+        var trigger = item.querySelector('.faq-trigger');
+        trigger.addEventListener('click', function () {
+          var isOpen = item.classList.toggle('is-open');
+          trigger.setAttribute('aria-expanded', String(isOpen));
+        });
+      });
+
+      /* 7. Supervision & Diplomas Toggle */
+      var supervisionBtn = document.getElementById('supervisionBtn');
+      var supervisionPanel = document.getElementById('supervisionPanel');
+      supervisionBtn.addEventListener('click', function () {
+        var isOpen = supervisionPanel.classList.toggle('is-open');
+        supervisionBtn.setAttribute('aria-expanded', String(isOpen));
+        supervisionBtn.textContent = isOpen
+          ? 'Скрыть подробности ↑'
+          : 'Личная терапия, супервизия и дипломы ↓';
+      });
+
+      /* 8. Live Yakutsk (UTC+9) vs Visitor Local Time & Interactive Slot Picker */
+      var yakutskTimeEl = document.getElementById('yakutskTime');
+      var localTimeEl = document.getElementById('localTime');
+      var localZoneEl = document.getElementById('localZone');
+      var tzDiffEl = document.getElementById('tzDiffText');
+      var slotChips = Array.prototype.slice.call(document.querySelectorAll('.slot-chip'));
+      var slotResultLine = document.getElementById('slotResultLine');
+      var slotStatusBadge = document.getElementById('slotStatusBadge');
+      var applySlotBtn = document.getElementById('applySlotBtn');
+      var tzIntervalId = null;
+      var selectedLocalHour = 13;
+      var currentSlotSummary = '';
+
+      function formatClock(date, timeZone) {
+        try {
+          return new Intl.DateTimeFormat('ru-RU', {
+            hour: '2-digit',
+            minute: '2-digit',
+            timeZone: timeZone
+          }).format(date);
+        } catch (err) {
+          var h = String(date.getHours()).padStart(2, '0');
+          var m = String(date.getMinutes()).padStart(2, '0');
+          return h + ':' + m;
+        }
+      }
+
+      function getDiffHoursFromYakutsk() {
+        var now = new Date();
+        var localOffsetMinutes = -now.getTimezoneOffset();
+        var yakutskOffsetMinutes = 9 * 60;
+        return (yakutskOffsetMinutes - localOffsetMinutes) / 60;
+      }
+
+      function updateSlotPreview(localHour) {
+        selectedLocalHour = localHour;
+        var diff = getDiffHoursFromYakutsk();
+        var rawYkt = localHour + diff;
+        var dayNote = '';
+        var yktHour = rawYkt;
+        if (yktHour >= 24) {
+          yktHour -= 24;
+          dayNote = ' (следующего дня)';
+        } else if (yktHour < 0) {
+          yktHour += 24;
+          dayNote = ' (предыдущего дня)';
+        }
+
+        var localStr = String(localHour).padStart(2, '0') + ':00';
+        var yktStr = String(Math.floor(yktHour)).padStart(2, '0') + ':00';
+
+        slotResultLine.textContent = 'Ваши ' + localStr + ' — это ' + yktStr + dayNote + ' в Якутске.';
+        currentSlotSummary = '~' + localStr + ' по моему времени (' + yktStr + ' ЯКТ)';
+
+        slotStatusBadge.className = 'slot-status';
+        if (yktHour >= 10 && yktHour <= 20) {
+          slotStatusBadge.classList.add('slot-status--good');
+          slotStatusBadge.textContent = 'Обычно удобно для встречи';
+        } else if (yktHour === 9 || yktHour === 21) {
+          slotStatusBadge.classList.add('slot-status--border');
+          slotStatusBadge.textContent = 'Пограничное время — уточню по запросу';
+        } else {
+          slotStatusBadge.classList.add('slot-status--night');
+          slotStatusBadge.textContent = 'В Якутске ночь — лучше выбрать более раннее окно';
+        }
+      }
+
+      slotChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          slotChips.forEach(function (c) { c.classList.remove('is-active'); });
+          chip.classList.add('is-active');
+          updateSlotPreview(Number(chip.getAttribute('data-local-hour')));
+        });
+      });
+
+      applySlotBtn.addEventListener('click', function () {
+        if (!currentSlotSummary) updateSlotPreview(selectedLocalHour);
+        contextState.slot = currentSlotSummary;
+        renderContextChips();
+        scrollToBookingAndFocus();
+        showToast('Удобное окно добавлено в заявку');
+      });
+
+      function updateClocks() {
+        var now = new Date();
+        yakutskTimeEl.textContent = formatClock(now, 'Asia/Yakutsk');
+        localTimeEl.textContent = formatClock(now);
+
+        var localOffsetMinutes = -now.getTimezoneOffset();
+        var diffHours = getDiffHoursFromYakutsk();
+        var localHoursSign = localOffsetMinutes >= 0 ? '+' : '';
+        var localUtcHours = localOffsetMinutes / 60;
+        var tzName = '';
+        try {
+          tzName = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+        } catch (e) {
+          tzName = '';
+        }
+        localZoneEl.textContent = 'UTC' + localHoursSign + localUtcHours + (tzName ? ' · ' + tzName : '');
+
+        if (diffHours === 0) {
+          tzDiffEl.textContent = 'Мы в одном часовом поясе — согласовать время будет максимально просто.';
+        } else if (diffHours > 0) {
+          tzDiffEl.textContent = 'В Якутске на ' + diffHours + ' ч. больше, чем у вас сейчас.';
+        } else {
+          tzDiffEl.textContent = 'В Якутске на ' + Math.abs(diffHours) + ' ч. меньше, чем у вас сейчас.';
+        }
+        updateSlotPreview(selectedLocalHour);
+      }
+
+      updateClocks();
+      if (tzIntervalId) clearInterval(tzIntervalId);
+      tzIntervalId = setInterval(updateClocks, 30000);
+
+      /* 9. Mobile Sticky CTA Bar visibility */
+      var mobileStickyBar = document.getElementById('mobileStickyBar');
+      var heroSection = document.getElementById('heroSection');
+      var heroVisible = true;
+      var bookingVisible = false;
+      var modalOpen = false;
+
+      function syncStickyBar() {
+        var show = !heroVisible && !bookingVisible && !modalOpen;
+        mobileStickyBar.classList.toggle('is-visible', show);
+      }
+
+      if ('IntersectionObserver' in window) {
+        var stickyObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.target === heroSection) heroVisible = entry.isIntersecting;
+            if (entry.target === bookingSection) bookingVisible = entry.isIntersecting;
+          });
+          syncStickyBar();
+        }, { threshold: 0.1 });
+
+        stickyObserver.observe(heroSection);
+        stickyObserver.observe(bookingSection);
+      }
+
+      /* 10. Booking Form with 152-ФЗ Validation & Instant Channel Handoff */
+      var bookingForm = document.getElementById('bookingForm');
+      var formError = document.getElementById('formError');
+      var bookingResult = document.getElementById('bookingResult');
+      var bookingPreviewText = document.getElementById('bookingPreviewText');
+      var copyBookingBtn = document.getElementById('copyBookingBtn');
+      var sendTelegramLink = document.getElementById('sendTelegramLink');
+      var sendEmailLink = document.getElementById('sendEmailLink');
+      var editBookingBtn = document.getElementById('editBookingBtn');
+      var preparedMessage = '';
+
+      bookingForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = clientNameInput.value.trim();
+        var format = document.getElementById('sessionFormat').value;
+        var channel = document.getElementById('replyChannel').value;
+        var contact = document.getElementById('clientContact').value.trim();
+        var note = document.getElementById('clientNote').value.trim();
+        var consent = document.getElementById('pdConsent').checked;
+
+        var errors = [];
+        if (!name) errors.push('укажите, как к вам обращаться');
+        if (!contact) errors.push('укажите контакт для ответа');
+        if (!consent) errors.push('подтвердите согласие на обработку персональных данных');
+
+        if (errors.length) {
+          formError.textContent = 'Пожалуйста, ' + errors.join(', ') + '.';
+          formError.classList.add('is-visible');
+          return;
+        }
+
+        formError.classList.remove('is-visible');
+
+        var lines = [
+          'Здравствуйте, Светлана! Хочу записаться на психологическую консультацию.',
+          'Имя: ' + name,
+          'Формат: ' + format,
+          'Удобный канал для ответа: ' + channel + ' (' + contact + ')'
+        ];
+        if (contextState.topic) {
+          lines.push('Тема запроса: ' + contextState.topic);
+        }
+        if (contextState.slot) {
+          lines.push('Удобное окно: ' + contextState.slot);
+        }
+        if (note) {
+          lines.push('Комментарий: ' + note);
+        }
+        preparedMessage = lines.join('\n');
+
+        bookingPreviewText.textContent = preparedMessage;
+        sendTelegramLink.href = 'https://t.me/SvetaRomancova?text=' + encodeURIComponent(preparedMessage);
+        sendEmailLink.href = 'mailto:romancsv@gmail.com?subject=' + encodeURIComponent('Запись на консультацию — ' + name) + '&body=' + encodeURIComponent(preparedMessage);
+
+        bookingForm.style.display = 'none';
+        bookingResult.classList.add('is-visible');
+        showToast('Текст обращения подготовлен');
+      });
+
+      editBookingBtn.addEventListener('click', function () {
+        bookingResult.classList.remove('is-visible');
+        bookingForm.style.display = 'flex';
+      });
+
+      copyBookingBtn.addEventListener('click', function () {
+        if (!preparedMessage) return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(preparedMessage).then(function () {
+            showToast('Текст скопирован в буфер обмена');
+          }).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      });
+
+      function fallbackCopy() {
+        var ta = document.createElement('textarea');
+        ta.value = preparedMessage;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('Текст скопирован в буфер обмена');
+        } catch (err) {
+          showToast('Выделите и скопируйте текст вручную');
+        }
+        document.body.removeChild(ta);
+      }
+
+      /* 11. Legal Modals (152-ФЗ, Оферта, Политика) */
+      var legalModal = document.getElementById('legalModal');
+      var modalTitle = document.getElementById('modalTitle');
+      var modalBody = document.getElementById('modalBody');
+      var modalCloseBtn = document.getElementById('modalCloseBtn');
+
+      var legalDocs = {
+        consent: {
+          title: 'Согласие на обработку персональных данных',
+          html: '<p>Настоящим я свободно, своей волей и в своём интересе даю согласие самозанятой (плательщику НПД) <strong>Романцовой Светлане Евгеньевне</strong> (ИНН: [указать ИНН], г. Якутск) на обработку персональных данных, указанных мной в форме записи на сайте: имя (или псевдоним), контактные данные (аккаунт мессенджера, номер телефона или адрес электронной почты) и необязательный краткий комментарий.</p>' +
+                '<p><strong>Цель обработки:</strong> обратная связь, согласование даты, времени и формата психологической консультации.</p>' +
+                '<p><strong>Ограничение:</strong> специальные категории персональных данных (сведения о состоянии здоровья, диагнозах и лекарственных назначениях) через форму сайта не собираются и не запрашиваются.</p>' +
+                '<p><strong>Срок и отзыв:</strong> согласие действует до достижения цели обработки либо до его отзыва путём направления уведомления на рабочий адрес электронной почты специалиста.</p>'
+        },
+        privacy: {
+          title: 'Политика конфиденциальности (шаблон под 152-ФЗ)',
+          html: '<p>Оператор персональных данных: самозанятая <strong>Романцова Светлана Евгеньевна</strong> (ИНН: [указать ИНН], г. Якутск). Перед публикацией на собственном домене рекомендуется указать российскую рабочую почту (например, на Яндекс/Mail.ru) и подтвердить регистрацию в реестре операторов ПДн Роскомнадзора.</p>' +
+                '<ul>' +
+                '<li>Первичный сбор и хранение персональных данных граждан РФ осуществляются на серверах, расположенных на территории Российской Федерации (ч. 5 ст. 18 № 152-ФЗ).</li>' +
+                '<li>Содержимое психологических консультаций строго конфиденциально, за исключением случаев прямой угрозы жизни и здоровью, предусмотренных законодательством РФ.</li>' +
+                '<li>Пользователь вправе в любой момент запросить уточнение или удаление своих контактных данных.</li>' +
+                '</ul>'
+        },
+        oferta: {
+          title: 'Договор публичной оферты (ключевые условия)',
+          html: '<p>Исполнитель: самозанятая <strong>Романцова Светлана Евгеньевна</strong> (плательщик НПД, ИНН: [указать ИНН]).</p>' +
+                '<ul>' +
+                '<li><strong>Предмет:</strong> индивидуальное психологическое консультирование (60 минут, очно в г. Якутске или онлайн). Услуга не является медицинской, диагнозы и медикаменты не назначаются.</li>' +
+                '<li><strong>Стоимость и чек:</strong> 5 000 ₽ за одну сессию. После оплаты формируется официальный чек через приложение «Мой налог» (№ 422-ФЗ).</li>' +
+                '<li><strong>Перенос и отмена:</strong> бесплатный перенос или отмена возможны не позднее чем за 24 часа до начала встречи (при необходимости уточните точное правило перед публикацией).</li>' +
+                '</ul>'
+        }
+      };
+
+      function openModal(docKey) {
+        var doc = legalDocs[docKey];
+        if (!doc) return;
+        modalTitle.textContent = doc.title;
+        modalBody.innerHTML = doc.html;
+        legalModal.classList.add('is-open');
+        modalOpen = true;
+        syncStickyBar();
+        modalCloseBtn.focus();
+      }
+
+      function closeModal() {
+        legalModal.classList.remove('is-open');
+        modalOpen = false;
+        syncStickyBar();
+      }
+
+      document.querySelectorAll('[data-modal]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openModal(btn.getAttribute('data-modal'));
+        });
+      });
+
+      modalCloseBtn.addEventListener('click', closeModal);
+      legalModal.addEventListener('click', function (e) {
+        if (e.target === legalModal) closeModal();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeModal();
+          closeDrawer();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
